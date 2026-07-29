@@ -1,0 +1,143 @@
+{
+  "_status": "SAMPLE_DATA_NOT_REAL",
+
+  "id": "tn-kadalur-north",
+  "stateSlug": "tamil-nadu",
+  "slug": "kadalur-north",
+  "state": "Tamil Nadu",
+  "name": "Kadalur North",
+  "nameLocal": "கடலூர் வடக்கு",
+  "house": "LOK_SABHA",
+  "electionYear": 2024,
+  "shuffleSeed": 91744,
+
+  "candidates": [
+    {
+      "id": "c_e2m8p4k6",
+      "identity": {
+        "name": "R. Kavitha Selvarajan",
+        "party": "Tamizhaga Makkal Munnetra Kazhagam",
+        "partyAbbreviation": "TMMK",
+        "symbol": "Coconut Farm",
+        "age": 47
+      },
+      "criminal": {
+        "pending": [
+          {
+            "caseNumber": "CC/119/2021",
+            "court": "JM Court, Kadalur",
+            "sections": ["IPC 143", "IPC 188"],
+            "chargesFramed": false,
+            "chargesFramedOn": null
+          }
+        ],
+        "convicted": []
+      },
+      "finances": {
+        "self": { "movable": 12400000, "immovable": 38000000 },
+        "spouse": { "movable": 3100000, "immovable": 0 },
+        "dependents": null,
+        "liabilities": 9200000,
+        "declaredAnnualIncome": 2840000
+      },
+      "education": {
+        "declared": "M.B.B.S.",
+        "institution": "Madras Medical College",
+        "year": 2002
+      },
+      "profession": "Medical practitioner",
+      "incumbentRecord": null,
+      "source": {
+        "publisher": "ECI_FORM_26",
+        "url": "https://affidavit.eci.gov.in/sample-not-real",
+        "retrievedOn": "2026-07-29"
+      }
+    },
+
+    {
+      "id": "c_f5n1r9t3",
+      "identity": {
+        "name": "S. Murugan",
+        "party": "Independent",
+        "partyAbbreviation": "IND",
+        "symbol": "Cot",
+        "age": 59
+      },
+      "criminal": { "pending": [], "convicted": [] },
+      "finances": {
+        "self": { "movable": 620000, "immovable": 4300000 },
+        "spouse": null,
+        "dependents": null,
+        "liabilities": 0,
+        "declaredAnnualIncome": 410000
+      },
+      "education": {
+        "declared": "Class 8",
+        "institution": null,
+        "year": null
+      },
+      "profession": "Fisherman",
+      "incumbentRecord": null,
+      "source": {
+        "publisher": "MYNETA",
+        "url": "https://myneta.info/sample-not-real",
+        "retrievedOn": "2026-07-29"
+      }
+    },
+
+    {
+      "id": "c_g8w2j5h7",
+      "identity": {
+        "name": "P. Anbarasu Thevar",
+        "party": "Anaithu Makkal Nala Peravai (Kadalur Maavatta Kazhagam)",
+        "partyAbbreviation": "AMNP(KMK)",
+        "symbol": "Table Lamp",
+        "age": 52
+      },
+      "criminal": {
+        "pending": [
+          {
+            "caseNumber": "SC/62/2020",
+            "court": "Sessions Court, Kadalur",
+            "sections": ["IPC 406", "IPC 420", "IPC 468"],
+            "chargesFramed": true,
+            "chargesFramedOn": "2022-01-17"
+          }
+        ],
+        "convicted": []
+      },
+      "finances": {
+        "self": { "movable": 156000000, "immovable": 294000000 },
+        "spouse": { "movable": 41000000, "immovable": 88000000 },
+        "dependents": { "movable": 6200000, "immovable": 0 },
+        "liabilities": 118000000,
+        "declaredAnnualIncome": 19700000
+      },
+      "education": {
+        "declared": "B.A. (Economics)",
+        "institution": "Annamalai University",
+        "year": 1996
+      },
+      "profession": "Business; Transport contractor",
+      "incumbentRecord": {
+        "house": "LOK_SABHA",
+        "termStart": "2019-05-30",
+        "attendancePct": 67.8,
+        "questionsAsked": 143,
+        "debatesParticipated": 22,
+        "privateMemberBills": 1,
+        "localAreaFund": { "allocated": 170000000, "utilised": 61200000 },
+        "source": {
+          "publisher": "PRS",
+          "url": "https://prsindia.org/mptrack/sample-not-real",
+          "retrievedOn": "2026-07-29"
+        }
+      },
+      "source": {
+        "publisher": "ECI_FORM_26",
+        "url": "https://affidavit.eci.gov.in/sample-not-real",
+        "retrievedOn": "2026-07-29"
+      }
+    }
+  ]
+}

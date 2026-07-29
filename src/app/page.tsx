@@ -1,4 +1,5 @@
-import { listConstituencies } from '@/data/load';
+import { getConstituencyIndex, listConstituencies } from '@/data/load';
+import { ConstituencyPicker } from '@/components/ConstituencyPicker';
 import styles from './page.module.css';
 
 const inr = new Intl.NumberFormat('en-IN', {
@@ -8,9 +9,10 @@ const inr = new Intl.NumberFormat('en-IN', {
 });
 
 export default async function Home() {
-  const constituencies = await listConstituencies();
+  const index = await getConstituencyIndex();
 
   // Temporary specimen values — see the note on the checks section below.
+  const constituencies = await listConstituencies();
   const everyone = constituencies.flatMap((c) => c.candidates);
   const longestParty = everyone
     .map((c) => c.identity.party)
@@ -30,26 +32,7 @@ export default async function Home() {
         </p>
       </header>
 
-      <h2 className={styles.sectionLabel}>Available constituencies</h2>
-      <ul className={styles.list}>
-        {constituencies.map((c) => (
-          <li key={c.id} className={styles.card}>
-            <span className={styles.cardName}>{c.name}</span>
-            {c.nameLocal && (
-              <span className={styles.cardNameLocal} lang="mr">
-                {c.nameLocal}
-              </span>
-            )}
-            {c._status === 'SAMPLE_DATA_NOT_REAL' && (
-              <span className={styles.tag}>Sample data</span>
-            )}
-            <span className={styles.cardMeta}>
-              {c.state} · {c.house === 'LOK_SABHA' ? 'Lok Sabha' : 'Assembly'}{' '}
-              {c.electionYear} · {c.candidates.length} candidates
-            </span>
-          </li>
-        ))}
-      </ul>
+      <ConstituencyPicker index={index} />
 
       {/*
         Rendering checks. Not product - this exists so the two typography

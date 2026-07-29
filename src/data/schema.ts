@@ -204,6 +204,17 @@ export const ConstituencySchema = z.object({
   _status: z.enum(['SAMPLE_DATA_NOT_REAL', 'TRANSCRIBED_VERIFIED']),
 
   id: z.string().regex(/^[a-z0-9-]+$/),
+
+  /**
+   * URL slugs, stored rather than derived from `state` / `name`.
+   *
+   * These end up in links shared over WhatsApp during a three-week window, so
+   * they have to survive editorial corrections to the display name. Deriving
+   * the slug would mean that fixing a spelling breaks every circulating link.
+   */
+  stateSlug: z.string().regex(/^[a-z0-9-]+$/),
+  slug: z.string().regex(/^[a-z0-9-]+$/),
+
   state: z.string().min(1),
   name: z.string().min(1),
   /** Display name in the local script, for the text-overflow cases. */
