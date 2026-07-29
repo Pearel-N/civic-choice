@@ -1,0 +1,98 @@
+@import './tokens.css';
+
+/* Reset ------------------------------------------------------------------ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--ink);
+  background: var(--surface);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+/* Base ------------------------------------------------------------------- */
+
+h1,
+h2,
+h3 {
+  line-height: var(--leading-tight);
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.011em;
+  text-wrap: balance;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+/*
+ * One visible focus style everywhere. Keyboard navigation is not a nicety
+ * here — a civic tool has to work on screen readers and cheap Android phones.
+ */
+:focus-visible {
+  outline: var(--border-width-thick) solid var(--focus);
+  outline-offset: 2px;
+  border-radius: var(--radius);
+}
+
+/*
+ * Indic scripts need more leading than Latin or their matras clip. Applied by
+ * language attribute so a single page can mix scripts correctly — which it
+ * will, since candidate names and party names often arrive transliterated
+ * while the constituency name is in the local script.
+ */
+:lang(hi),
+:lang(mr),
+:lang(ta),
+:lang(te),
+:lang(bn),
+:lang(kn),
+:lang(ml),
+:lang(gu),
+:lang(pa),
+:lang(or) {
+  line-height: var(--leading-indic);
+}
+
+/*
+ * Every number in this app sits in a column that gets compared against the
+ * column beside it. Proportional figures make that comparison harder to read,
+ * so digits are tabular by default anywhere we mark data.
+ */
+.numeric,
+[data-numeric] {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}

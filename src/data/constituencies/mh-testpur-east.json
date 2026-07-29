@@ -1,0 +1,211 @@
+{
+  "_status": "SAMPLE_DATA_NOT_REAL",
+
+  "id": "mh-testpur-east",
+  "state": "Maharashtra",
+  "name": "Testpur East",
+  "nameLocal": "टेस्टपूर पूर्व",
+  "house": "STATE_ASSEMBLY",
+  "electionYear": 2024,
+  "shuffleSeed": 48221,
+
+  "candidates": [
+    {
+      "id": "c_a1f9k3m7",
+      "identity": {
+        "name": "Sunita Ramrao Deshmukh",
+        "party": "Rashtriya Loktantrik Samaj Paksha (Ekjut)",
+        "partyAbbreviation": "RLSP(E)",
+        "symbol": "Ceiling Fan",
+        "age": 54
+      },
+      "criminal": {
+        "pending": [
+          {
+            "caseNumber": "RCC/442/2019",
+            "court": "JMFC Testpur",
+            "sections": ["IPC 143", "IPC 341", "IPC 353"],
+            "chargesFramed": true,
+            "chargesFramedOn": "2021-03-11"
+          },
+          {
+            "caseNumber": "CC/88/2022",
+            "court": "Sessions Court, Testpur",
+            "sections": ["IPC 420", "IPC 120B"],
+            "chargesFramed": false,
+            "chargesFramedOn": null
+          }
+        ],
+        "convicted": []
+      },
+      "finances": {
+        "self": { "movable": 41250000, "immovable": 187000000 },
+        "spouse": { "movable": 9800000, "immovable": 62000000 },
+        "dependents": null,
+        "liabilities": 73400000,
+        "declaredAnnualIncome": 8420000
+      },
+      "education": {
+        "declared": "M.A. (Political Science)",
+        "institution": "Rashtrasant Tukadoji Maharaj Nagpur University",
+        "year": 1994
+      },
+      "profession": "Agriculture; Social work",
+      "incumbentRecord": {
+        "house": "STATE_ASSEMBLY",
+        "termStart": "2019-11-28",
+        "attendancePct": 81.4,
+        "questionsAsked": 214,
+        "debatesParticipated": 37,
+        "privateMemberBills": 2,
+        "localAreaFund": { "allocated": 100000000, "utilised": 71300000 },
+        "source": {
+          "publisher": "PRS",
+          "url": "https://prsindia.org/mlatrack/sample-not-real",
+          "retrievedOn": "2026-07-29"
+        }
+      },
+      "source": {
+        "publisher": "ECI_FORM_26",
+        "url": "https://affidavit.eci.gov.in/sample-not-real",
+        "retrievedOn": "2026-07-29"
+      }
+    },
+
+    {
+      "id": "c_b7q2x5n1",
+      "identity": {
+        "name": "Imran Abdul Qureshi",
+        "party": "Bharatiya Kisan Aur Shramik Vikas Party",
+        "partyAbbreviation": "BKSVP",
+        "symbol": "Whistle",
+        "age": 41
+      },
+      "criminal": { "pending": [], "convicted": [] },
+      "finances": {
+        "self": { "movable": 1840000, "immovable": 0 },
+        "spouse": null,
+        "dependents": null,
+        "liabilities": 620000,
+        "declaredAnnualIncome": 740000
+      },
+      "education": {
+        "declared": "B.Com.",
+        "institution": "Testpur City College",
+        "year": 2006
+      },
+      "profession": "Schoolteacher",
+      "incumbentRecord": null,
+      "source": {
+        "publisher": "MYNETA",
+        "url": "https://myneta.info/sample-not-real",
+        "retrievedOn": "2026-07-29"
+      }
+    },
+
+    {
+      "id": "c_c4z8w6r2",
+      "identity": {
+        "name": "Vikram Shantilal Jhaveri",
+        "party": "Independent",
+        "partyAbbreviation": "IND",
+        "symbol": "Almirah",
+        "age": 63
+      },
+      "criminal": {
+        "pending": [
+          {
+            "caseNumber": "SC/17/2016",
+            "court": "Sessions Court, Testpur",
+            "sections": ["IPC 307", "Arms Act 25"],
+            "chargesFramed": true,
+            "chargesFramedOn": "2018-08-02"
+          }
+        ],
+        "convicted": [
+          {
+            "caseNumber": "CC/301/2011",
+            "court": "JMFC Testpur",
+            "sections": ["IPC 279"],
+            "convictedOn": "2013-06-19",
+            "sentence": "Fine of ₹2,500"
+          }
+        ]
+      },
+      "finances": {
+        "self": { "movable": 812000000, "immovable": 1340000000 },
+        "spouse": { "movable": 96000000, "immovable": 410000000 },
+        "dependents": { "movable": 24000000, "immovable": 0 },
+        "liabilities": 388000000,
+        "declaredAnnualIncome": 61200000
+      },
+      "education": {
+        "declared": "Class 10 (SSC)",
+        "institution": null,
+        "year": 1978
+      },
+      "profession": "Business; Real estate",
+      "incumbentRecord": null,
+      "source": {
+        "publisher": "ECI_FORM_26",
+        "url": "https://affidavit.eci.gov.in/sample-not-real",
+        "retrievedOn": "2026-07-29"
+      }
+    },
+
+    {
+      "id": "c_d9t3y7v4",
+      "identity": {
+        "name": "Lakshmi Narayan Gaikwad",
+        "party": "Vanchit Bahujan Adhikar Manch (Testpur Zilla Samiti)",
+        "partyAbbreviation": "VBAM(TZS)",
+        "symbol": "Gas Cylinder",
+        "age": 37
+      },
+      "criminal": {
+        "pending": [
+          {
+            "caseNumber": "RCC/210/2023",
+            "court": "JMFC Testpur",
+            "sections": ["IPC 188", "IPC 283"],
+            "chargesFramed": false,
+            "chargesFramedOn": null
+          }
+        ],
+        "convicted": []
+      },
+      "finances": {
+        "self": { "movable": 340000, "immovable": 2100000 },
+        "spouse": { "movable": 115000, "immovable": 0 },
+        "dependents": null,
+        "liabilities": 1450000,
+        "declaredAnnualIncome": null
+      },
+      "education": {
+        "declared": "B.A. (incomplete)",
+        "institution": "Testpur City College",
+        "year": null
+      },
+      "profession": "Trade union organiser",
+      "incumbentRecord": {
+        "house": "STATE_ASSEMBLY",
+        "termStart": "2019-11-28",
+        "attendancePct": 44.2,
+        "questionsAsked": 9,
+        "debatesParticipated": 3,
+        "privateMemberBills": 0,
+        "localAreaFund": null,
+        "source": {
+          "publisher": "PRS",
+          "url": "https://prsindia.org/mlatrack/sample-not-real",
+          "retrievedOn": "2026-07-29"
+        }
+      },
+      "source": {
+        "publisher": "MYNETA",
+        "url": "https://myneta.info/sample-not-real",
+        "retrievedOn": "2026-07-29"
+      }
+    }
+  ]
+}

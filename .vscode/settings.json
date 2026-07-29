@@ -1,0 +1,18 @@
+{
+  // Use the TypeScript in node_modules (5.9.3), not the one bundled with the
+  // editor. Required for the tsconfig `plugins` array to load at all — without
+  // this, typescript-plugin-css-modules is silently ignored.
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+
+  // Show the real import path rather than a relative guess.
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+
+  "files.associations": {
+    "*.css": "css"
+  },
+
+  // The CSS-in-JS linter in VS Code doesn't know native nesting or
+  // color-mix(), both of which tokens.css uses.
+  "css.lint.unknownAtRules": "ignore"
+}

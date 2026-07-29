@@ -1,0 +1,113 @@
+/**
+ * Design tokens.
+ *
+ * The rule for the rest of the codebase: component CSS uses var(--*) and never
+ * a raw number or hex. That is the one genuinely useful thing a utility
+ * framework enforces, and it costs nothing to keep by hand.
+ *
+ * On the palette — the PRD's hard constraint is "zero political branding, party
+ * colours, or subjective imagery", and in India almost every colour is claimed:
+ * saffron, green, blue, red, and the tricolour are all party signals. So the
+ * interface is deliberately monochrome. Selection is expressed with an ink
+ * border and a grey tint, not a colour. The only non-neutral hue in the system
+ * is the focus ring, which is a desaturated violet precisely because nothing in
+ * Indian electoral politics uses it — it reads as browser chrome, not allegiance.
+ *
+ * It should look like an Election Commission notice, not a product. That is a
+ * credibility argument as much as an aesthetic one.
+ */
+
+:root {
+  /* Spacing — 4px base. Use these; do not invent 13px. */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+
+  /* Type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+
+  --leading-tight: 1.25;
+  --leading-normal: 1.55;
+
+  /*
+   * Devanagari, Tamil and Telugu glyphs are taller than Latin and carry
+   * matras above and below the baseline, so they clip at Latin line-heights.
+   * Indic text uses --leading-indic; see the :lang rules in globals.css.
+   */
+  --leading-indic: 1.85;
+
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-bold: 650;
+
+  /*
+   * "Noto Sans" ahead of the Devanagari face so Latin stays consistent while
+   * Indic falls through to the script-specific font on each platform.
+   */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Noto Sans', 'Noto Sans Devanagari', 'Nirmala UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, monospace;
+
+  /* Surfaces — a faint warm paper tint, not pure white */
+  --surface: #fdfdfc;
+  --surface-raised: #ffffff;
+  --surface-sunken: #f4f4f1;
+  --surface-inset: #ebebe7;
+
+  /* Ink */
+  --ink: #16160f;
+  --ink-secondary: #4a4a42;
+  --ink-muted: #78786e;
+  --ink-inverse: #fdfdfc;
+
+  /* Lines */
+  --border: #dcdcd6;
+  --border-strong: #b4b4ab;
+
+  /*
+   * Selection state. Ink, not colour — see the palette note above.
+   */
+  --selected-border: #16160f;
+  --selected-fill: color-mix(in oklab, #16160f 5%, transparent);
+
+  /* Focus ring — deliberately unclaimed by any party */
+  --focus: #5b53c6;
+
+  /*
+   * Data semantics. These encode a judgement, so they are used only where the
+   * underlying fact is uncontested: a framed charge is a court's finding, not
+   * ours. Never applied to assets, education or attendance.
+   */
+  --flag-serious: #8c2f1f;
+  --flag-neutral: var(--ink-muted);
+
+  --radius: 3px;
+  --radius-lg: 5px;
+
+  --border-width: 1px;
+  --border-width-thick: 2px;
+
+  /* Layout */
+  --content-max: 46rem;
+  --metric-col-width: 9.5rem;
+  --candidate-col-min: 8.75rem;
+
+  --duration: 120ms;
+  --ease: cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration: 0ms;
+  }
+}
